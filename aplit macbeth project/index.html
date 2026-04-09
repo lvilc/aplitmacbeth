@@ -99,7 +99,7 @@
         <h1>Macbeth Scavenger Hunt</h1>
         <main>
             <h2>How this works</h2>
-            <p>The goal is to end up on the winning page. So how do you get there? You'll be looking for the lines the key quote from each character is found in on the MyShakespear website. You won't be given any act for the quotes. In the text box provided, you'll type the each of the line numbers. As for the analysis and little summaries, click <a href="">here</a>.</p>
+            <p>The goal is to end up on the winning page. So how do you get there? You'll be looking for the lines the key quote from each character is found in on the MyShakespear website. You won't be given any act for the quotes. In the text box provided, you'll type the each of the line numbers. As for the analysis and little summaries, click <a href="reflect.html" target="_blank">here</a>.</p>
             <br>
              <input type="text" id="passwordInput" placeholder="Enter Line Numbers">
   <button onclick="checkPassword()">Submit</button>
@@ -277,9 +277,9 @@
       const userInput = document.getElementById("passwordInput").value;
 
       if (userInput === correctPassword) {
-        window.open("https://www.google.com", "_blank"); // CHANGE LINK
+        window.open("youwon.html", "_blank"); // CHANGE LINK
       } else {
-        document.getElementById("message").textContent = "Incorrect password!";
+        window.alert("ahaha no");
       }
     }
   </script>
